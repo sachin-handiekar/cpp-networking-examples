@@ -33,3 +33,7 @@ The programs are in `build/`, in a folder for each part. Each part's README show
 - The servers use port 5050 and accept connections only from your own computer. Run one at a time.
 - Stop a server with Ctrl+C.
 - They're written for learning. For real services, add encryption, and consider a well-tested library.
+
+## Licence
+
+You can use this code under the [MIT licence](LICENSE).
