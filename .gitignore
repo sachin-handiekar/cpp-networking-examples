@@ -1,0 +1,10 @@
+# Build output
+build*/
+*.o
+*.out
+*.dSYM/
+*.profraw
+*.profdata
+*.gcda
+
+.DS_Store
